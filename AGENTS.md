@@ -7,7 +7,7 @@ lives in `charly.yml` at the repo root. There is no source tree.
 Canonical files:
 
 - `charly.yml` — the `redis:` candy entity (description, `require`, `distro`,
-  `env`, `port`, `service`, `plan`) and its `skill:` entity.
+  `env`, `provide`, `service`, `plan`) and its `skill:` entity.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 

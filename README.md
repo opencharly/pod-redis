@@ -45,7 +45,7 @@ consumers receive `redis://localhost:6379`, cross-container consumers receive
 ## Layout
 
 - `charly.yml` — the `redis:` candy entity (description, `require`, `distro`,
-  `env`, `port`, `service`, `plan`) plus its `skill:` entity.
+  `env`, `provide`, `service`, `plan`) plus its `skill:` entity.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
